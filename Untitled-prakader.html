@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Kader Website HTML - Alternatif</title>
+    <link rel="stylesheet" href="tugas.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="#profile">Profil</a>
+        <a href="#education">Pendidikan</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#skills">Kemampuan</a>
+    </div>
+
+    <div class="container">
+        <!-- Gambar Profil -->
+        <img src="WhatsApp Image 2026-05-22 at 11.34.27 (1).jpegg" alt="Foto Profil">
+
+        <!-- Bagian Profil -->
+        <div class="profile-section" id="profile">
+            <h1>Curiculum Vitae</h1>
+            <h2>LAURA ADELIA</h2>
+            <h2>125140068</h2>
+            <h3>No WhatsApp: 081379277069</h3>
+            <h3>Instagram: <a href="https://www.instagram.com/de_adelia21/profilecard/?igsh=MWNtc2VyMjZ6bnUxdA==" target="_blank">@de_adelia21</a></h3>
+            <h3>Email: <a href="mailto:Laura.125140068@student.itera.ac.id" target="_blank">laura.125140068@student.itera.ac.id</a></h3>
+        </div>
+
+        <!-- Tentang Saya -->
+        <h3>Tentang Saya</h3>
+        <p>Saya merupakan mahasiswa yang sedang menempuh pendidikan di Institut Teknologi Sumatra dari program studi Teknik Informatika. Saya memiliki minat tinggi pada ilmu pengetahuan, berorientasi pada target, dan berkomitmen untuk mencapai tujuan yang telah saya tetapkan.</p>
+
+        <!-- Riwayat Pendidikan -->
+        <h3 id="education">Riwayat Pendidikan</h3>
+        <table>
+            <tr>
+                <th>Tahun</th>
+                <th>Sekolah</th>
+                <th>Jurusan</th>
+            </tr>
+            <tr>
+                <td>2022-202</td>
+                <td>SMAN 1 Pesisir Selatan</td>
+                <td>MIPA</td>
+            </tr>
+            <tr>
+                <td>2025-Sekarang</td>
+                <td>Institut Teknologi Sumatra</td>
+                <td>Teknik Informatika</td>
+            </tr>
+        </table>
+
+        <!-- Pengalaman -->
+        <h3 id="experience">Pengalaman</h3>
+        <table>
+            <tr>
+                <td>Divisi koorlap makrab angkatan 25 dan divisi koorlap pemilihan ketua angkatan 2025</td>
+            </tr>
+            <tr>
+                <td>Anggota UKM BANDMINTON</td>
+            </tr>
+        </table>
+
+        <!-- Kemampuan -->
+        <h3 id="skills">Kemampuan</h3>
+        <ul>
+            <li>Ahli Microsoft Word</li>
+            <li>Copywriting</li>
+            <li>Fast Learner</li>
+        </ul>
+    </div>
+</body>
+</html>
+ 138 changes: 138 additions & 0 deletions138  
+tugas.css
+Original file line number	Diff line number	Diff line change
+@@ -0,0 +1,138 @@
+/* Mengatur tampilan body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #80deea);
+    color: #444;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Mengatur container utama dengan gaya modern */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+}
+
+/* Mengatur judul utama */
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #00796b;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #00796b;
+    margin: 0;
+}
+
+/* Mengatur gaya navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background-color: #00796b;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #004d40;
+}
+
+/* Mengatur gambar profil */
+img {
+    display: block;
+    margin: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #00796b;
+    margin-bottom: 20px;
+}
+
+/* Mengatur tabel dengan desain modern */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #00796b;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+    border-radius: 5px 5px 0 0;
+}
+
+td {
+    padding: 12px;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Mengatur daftar kemampuan */
+ul {
+    padding-left: 20px;
+    list-style-type: square;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #00796b;
+}
+
+/* Mengatur link */
+a {
+    color: #00796b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mengatur bagian profil menggunakan flexbox */
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Efek hover untuk tabel */
+tr:hover td {
+    background-color: #e0f7fa;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    img {
+        width: 120px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+} /* Mengatur container utama dengan gaya modern */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+
+    /* Background hijau */
+    background: linear-gradient(to bottom right, #c8e6c9, #81c784);
+
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #66bb6a;
+
+    /* Warna teks */
+    color: #1b1b1b;
+}
